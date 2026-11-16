@@ -3,8 +3,7 @@
 ### Aspiring AWS Cloud & DevOps Engineer ☁️
 
 🎓 M.Sc. Computer Science Student  
-☁️ AWS Cloud & DevOps Enthusiast  
-💻 Frontend Development Background  
+☁️ AWS Cloud & DevOps Enthusiast   
 📍 Nashik, Pune, Maharashtra, India
 
 ---
